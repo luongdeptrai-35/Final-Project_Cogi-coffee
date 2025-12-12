@@ -146,25 +146,6 @@ namespace Final_Project.Controllers
                             price = topping.Price,
                             quantity = 0,
                         };
-
-            /*var toppings = new List<Object>();
-
-            if (_item.ToppingIds is not null && _item.ToppingIds.Any())
-            {
-                foreach (string topping in _item.ToppingIds)
-                {
-                    var toppingItem = await _toppingService.GetAsync(topping);
-                    var toppingObject = new
-                    {
-                        id = toppingItem.Id,
-                        name = toppingItem.Name,
-                        price = toppingItem.Price,
-                        quantity = 0
-                    };
-                    toppings.Add(toppingObject);
-                }
-            }*/
-
             var itemObject = new
             {
                 id = _item.Id,
